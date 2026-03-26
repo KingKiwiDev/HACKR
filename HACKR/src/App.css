@@ -1,0 +1,90 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0a0a75 0%, #1a1a8e 100%);
+  color: #fff;
+  font-family: monospace, sans-serif;
+  padding: 20px;
+  gap: 40px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.header svg {
+  filter: drop-shadow(0 0 20px rgba(128, 255, 0, 0.4));
+  animation: float 3s ease-in-out infinite;
+}
+
+.title {
+  font-size: 48px;
+  font-weight: 900;
+  color: #80ff00;
+  text-shadow: 0 0 20px rgba(128, 255, 0, 0.6), 0 0 40px rgba(128, 255, 0, 0.3);
+  margin: 0;
+  letter-spacing: 3px;
+}
+
+.header p {
+  font-size: 14px;
+  color: #a0ff20;
+  opacity: 0.8;
+  margin: 0;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.content {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    gap: 30px;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .header p {
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    gap: 20px;
+  }
+
+  .title {
+    font-size: 28px;
+    letter-spacing: 2px;
+  }
+
+  .header svg {
+    width: 200px !important;
+    height: 200px !important;
+  }
+}

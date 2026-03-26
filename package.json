@@ -1,0 +1,8 @@
+{
+  "devDependencies": {
+    "@types/node": "^25.5.0"
+  },
+  "dependencies": {
+    "kahoot.js-latest": "^1.0.8"
+  }
+}
